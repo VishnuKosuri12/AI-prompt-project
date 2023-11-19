@@ -412,5 +412,6 @@ def main():
         print(f"\n❌ Error during execution: {e}")
         print("   Please check your git configuration and try again.")
 
+
 if __name__ == "__main__":
     main()
