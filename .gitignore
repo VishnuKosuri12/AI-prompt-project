@@ -1,0 +1,131 @@
+# -----------------------------------------------------------------------------
+# Python Environment and Bytecode
+# -----------------------------------------------------------------------------
+# Bytecode and compilation artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Dynamically generated libraries, eggs, and wheels
+*.so
+*.egg
+*.egg-info/
+.installed.cfg
+.Python
+*.whl
+
+# -----------------------------------------------------------------------------
+# Virtual Environments
+# -----------------------------------------------------------------------------
+# Standard virtual environment directory names
+env/
+venv/
+ENV/
+.venv/
+
+# Python packaging project environments (PEP 582)
+__pypackages__/
+
+# -----------------------------------------------------------------------------
+# Build, Distribution, and Packaging Artifacts
+# -----------------------------------------------------------------------------
+build/
+dist/
+develop-eggs/
+eggs/
+.eggs/
+parts/
+sdist/
+lib/
+lib64/
+wheels/
+share/python-wheels/
+MANIFEST
+.pdm-build/
+
+# -----------------------------------------------------------------------------
+# Dependency Management Files
+# -----------------------------------------------------------------------------
+# Pip
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Pipenv
+Pipfile.lock
+
+# Poetry
+poetry.lock
+
+# PDM
+pdm.lock
+.pdm.toml
+.pdm-python
+
+# -----------------------------------------------------------------------------
+# IDE and Editor-specific Files
+# -----------------------------------------------------------------------------
+# Integrated Development Environments (IDEs)
+.vscode/           # Visual Studio Code
+.idea/             # JetBrains IDEs (PyCharm, IntelliJ)
+.spyderproject     # Spyder
+.spyproject
+.ropeproject
+
+# Text Editors
+*.sublime-workspace # Sublime Text
+*.sublime-project
+
+# Static Analysis and Caching
+.mypy_cache/       # MyPy
+.pyre/             # Pyre
+.pytype/           # Pytype
+.ruff_cache/       # Ruff
+.dmypy.json
+dmypy.json
+
+# -----------------------------------------------------------------------------
+# Testing and Coverage
+# -----------------------------------------------------------------------------
+# Test runners and cache
+.pytest_cache/     # pytest
+.tox/              # tox
+.nox/              # nox
+nosetests.xml      # nose
+
+# Coverage reports
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.cover
+.hypothesis/       # Hypothesis data
+
+# -----------------------------------------------------------------------------
+# Logs, Runtime Data, and Cache
+# -----------------------------------------------------------------------------
+*.log
+.cache/            # General cache directory
+cython_debug/
+
+# -----------------------------------------------------------------------------
+# Frameworks and Tools
+# -----------------------------------------------------------------------------
+# Django
+local_settings.py  # Local/sensitive settings
+db.sqlite3         # SQLite database file
+db.sqlite3-journal # SQLite journal file
+
+# Flask
+instance/          # Application instance folders
+.webassets-cache
+
+# Scrapy
+.scrapy/           # Scrapy cache
+
+# Celery
+celerybeat-schedule
+
+# Jupyter / IPython
+.ipynb_checkpoints/ # Notebook checkpoints
+profile_default/
+ipython_config.py
