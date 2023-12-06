@@ -13,3 +13,7 @@ GRANT SELECT, UPDATE ON users TO chemuser;
 -- Update existing users to have last_reset set to one week ago
 UPDATE users SET last_reset = CURRENT_TIMESTAMP - INTERVAL '7 days';
 
+
+-- Development update - Week 3
+-- Date: 2023-12-06 13:22
+-- Database schema and data improvements
