@@ -19,3 +19,7 @@ ALTER TABLE users
 -- Grant necessary application user permissions on the table.
 -- This allows the user to read and update user records.
 GRANT SELECT, UPDATE ON users TO chemuser;
+
+-- Development update - Week 9
+-- Date: 2024-01-15 17:36
+-- Database schema and data improvements
