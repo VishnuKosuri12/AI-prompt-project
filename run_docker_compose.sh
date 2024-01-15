@@ -57,3 +57,8 @@ echo "docker compose logs -f"
 echo ""
 echo "To stop the application, run:"
 echo "docker compose down" 
+
+# Development Update - Week 9
+# Date: 2024-01-15 13:47
+# Project: ChemTrack Chemical Management System
+
