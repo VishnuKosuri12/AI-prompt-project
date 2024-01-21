@@ -17,3 +17,7 @@ UPDATE users SET last_reset = CURRENT_TIMESTAMP - INTERVAL '7 days';
 -- Development update - Week 3
 -- Date: 2023-12-06 13:22
 -- Database schema and data improvements
+
+-- Development update - Week 10
+-- Date: 2024-01-21 14:06
+-- Database schema and data improvements
