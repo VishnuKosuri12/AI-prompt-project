@@ -118,3 +118,7 @@ SELECT 'Number of chemicals created:' AS info, COUNT(*) AS value FROM chemicals;
 SELECT 'Number of inventory items created:' AS info, COUNT(*) AS value FROM inventory;
 SELECT 'Minimum chemicals per location:' AS info, MIN(count) AS value FROM (SELECT location_id, COUNT(*) FROM inventory GROUP BY location_id) AS counts;
 SELECT 'Maximum chemicals per location:' AS info, MAX(count) AS value FROM (SELECT location_id, COUNT(*) FROM inventory GROUP BY location_id) AS counts;
+
+-- Development update - Week 11
+-- Date: 2024-01-30 13:59
+-- Database schema and data improvements
