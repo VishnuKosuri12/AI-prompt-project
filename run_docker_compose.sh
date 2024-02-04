@@ -62,3 +62,8 @@ echo "docker compose down"
 # Date: 2024-01-15 13:47
 # Project: ChemTrack Chemical Management System
 
+
+# Development Update - Week 12
+# Date: 2024-02-04 18:54
+# Project: ChemTrack Chemical Management System
+
