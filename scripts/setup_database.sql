@@ -121,3 +121,7 @@ INSERT INTO roles (role_name, role_description) VALUES
 ('manager', 'Can view reports and approve chemical orders');
 
 -- Users table is left empty as per requirements
+
+-- Development update - Week 15
+-- Date: 2024-02-25 09:36
+-- Database schema and data improvements
