@@ -129,3 +129,7 @@ INSERT INTO roles (role_name, role_description) VALUES
 -- Development update - Week 19
 -- Date: 2024-03-24 18:12
 -- Database schema and data improvements
+
+-- Development update - Week 23
+-- Date: 2024-04-21 10:35
+-- Database schema and data improvements
