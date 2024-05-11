@@ -273,3 +273,7 @@ CREATE INDEX idx_user_preferences_user_name ON user_preferences(user_name);
 -- Development update - Week 23
 -- Date: 2024-04-24 12:12
 -- Database schema and data improvements
+
+-- Development update - Week 26
+-- Date: 2024-05-11 12:47
+-- Database schema and data improvements
