@@ -294,3 +294,7 @@ SELECT 'Maximum chemicals per location:' AS info, MAX(count) AS value FROM (SELE
 -- Development update - Week 18
 -- Date: 2024-03-17 18:11
 -- Database schema and data improvements
+
+-- Development update - Week 26
+-- Date: 2024-05-11 12:29
+-- Database schema and data improvements
