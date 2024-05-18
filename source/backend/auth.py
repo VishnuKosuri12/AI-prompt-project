@@ -130,3 +130,7 @@
 # Development update - Week 1
 # Date: 2023-11-20 09:43
 # ChemTrack application improvements
+
+# Development update - Week 27
+# Date: 2024-05-18 17:39
+# ChemTrack application improvements
