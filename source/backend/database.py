@@ -106,3 +106,7 @@
 # Development update - Week 26
 # Date: 2024-05-13 09:47
 # ChemTrack application improvements
+
+# Development update - Week 27
+# Date: 2024-05-19 18:48
+# ChemTrack application improvements
