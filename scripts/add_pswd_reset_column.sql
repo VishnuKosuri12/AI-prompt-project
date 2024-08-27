@@ -235,3 +235,7 @@ GRANT SELECT, UPDATE ON users TO chemuser;
 -- Development update - Week 37
 -- Date: 2024-07-31 11:02
 -- Database schema and data improvements
+
+-- Development update - Week 41
+-- Date: 2024-08-27 12:43
+-- Database schema and data improvements
